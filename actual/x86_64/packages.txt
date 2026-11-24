@@ -1,3 +1,9 @@
+name: consolekit2
+ver: 1.0
+sha256: 90d5ba8dce76ba60a1c9053a228d82ba3243815608155847f63cc4155949500d
+packagepath: consolekit2.tar.bz2
+size: 821250
+
 name: fastcompmgr
 ver: 1.0
 sha256: 1340d819690eb2252c8bf886f00b108c9c6924718c5eeae3c5f78bb12f8a333a
@@ -16,6 +22,12 @@ sha256: 035e819bfdcaee76e71d96afb05636196c76e01f34578c08ea42b809274c3157
 packagepath: ftr-btmgr.tar.bz2
 size: 2830935
 
+name: ftr-init
+ver: 1.0
+sha256: 0decc9837fae339af9fd88d8bcf231cef89c8e59ec011fd3c8be1bf4a6e692f1
+packagepath: ftr-init.tar.bz2
+size: 8695
+
 name: ftr-mixer
 ver: 1.0
 sha256: 7de6057c20240afb2783acdc8a0ec813f828332975ae8b9bd19c2130311f780e
@@ -33,6 +45,12 @@ ver: 1.0
 sha256: 9e040837a3796ab91db57c67c2c821e8e1521c2e8f5c51ead139d9c64a264818
 packagepath: ftr-settings-manager.tar.bz2
 size: 2809367
+
+name: ftr-targets
+ver: 1.0
+sha256: fb839f6e8599d86e4e9ba88e341c226f16e58867acbc4875e9ef22707f4d3593
+packagepath: ftr-targets.tar.bz2
+size: 3042
 
 name: ftr-xkbmap
 ver: 1.0
@@ -76,17 +94,17 @@ sha256: 95bcdc8170a159021d770c4380acab41e291428f5efd4ab0997b5444880bb226
 packagepath: ntpd.tar.bz2
 size: 45397
 
-name: obamenu
-ver: 1.0
-sha256: 1abd503d0894dcafe83eabc0a619540cc5a50157b786320da0be4301a2e82e9b
-packagepath: obamenu.tar.bz2
-size: 183515
-
 name: openbox-themes
 ver: 1.0
 sha256: 565cd02f54435b82fce1392a0621a6d962974b3b6efd3511f5c80f64d95bc16f
 packagepath: openbox-themes.tar.bz2
 size: 1230
+
+name: polkit
+ver: 1.0
+sha256: 341aa72c180e753c1c1839702e0242dc46360ba80aea6d93c5ae440e42f82ccf
+packagepath: polkit.tar.bz2
+size: 639099
 
 name: wpa_cute
 ver: 1.0

@@ -46,6 +46,12 @@ sha256: 9e040837a3796ab91db57c67c2c821e8e1521c2e8f5c51ead139d9c64a264818
 packagepath: ftr-settings-manager.tar.bz2
 size: 2809367
 
+name: ftr-sudo
+ver: 1.0
+sha256: 0bdc412240b6875b2f5cd0f3c45cbfd5ee62154078a8318997fb1b7c1b0b1c29
+packagepath: ftr-sudo.tar.bz2
+size: 2552407
+
 name: ftr-targets
 ver: 1.0
 sha256: fb839f6e8599d86e4e9ba88e341c226f16e58867acbc4875e9ef22707f4d3593

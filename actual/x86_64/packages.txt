@@ -1,9 +1,3 @@
-name: consolekit2
-ver: 1.0
-sha256: 90d5ba8dce76ba60a1c9053a228d82ba3243815608155847f63cc4155949500d
-packagepath: consolekit2.tar.bz2
-size: 821250
-
 name: fastcompmgr
 ver: 1.0
 sha256: 1340d819690eb2252c8bf886f00b108c9c6924718c5eeae3c5f78bb12f8a333a
@@ -54,9 +48,9 @@ size: 2552407
 
 name: ftr-targets
 ver: 1.0
-sha256: fb839f6e8599d86e4e9ba88e341c226f16e58867acbc4875e9ef22707f4d3593
+sha256: c63f5af193f3aa587d99e988cce74c97fffc768d84948a9f56e1fd977b9f929a
 packagepath: ftr-targets.tar.bz2
-size: 3042
+size: 3047
 
 name: ftr-xkbmap
 ver: 1.0
@@ -69,12 +63,6 @@ ver: 1.0
 sha256: 4b4493a14140d568ee8d614e5a2d519a953699673052bfd08efbe83de5fbdc08
 packagepath: gsimplecal.tar.bz2
 size: 247002
-
-name: kernel
-ver: 1.0
-sha256: f46c54402ad49d494a8b0f965a3117183b58ac6d0f88e7642182f57fd1c6be25
-packagepath: kernel.tar.bz2
-size: 4104077
 
 name: kernel-modules-7.2
 ver: 1.0
@@ -102,15 +90,9 @@ size: 45397
 
 name: openbox-themes
 ver: 1.0
-sha256: 565cd02f54435b82fce1392a0621a6d962974b3b6efd3511f5c80f64d95bc16f
+sha256: 3a12f39a603102acacc7c8eae3ea8322b88d9330ca2c38e0d0e1c0777dba5991
 packagepath: openbox-themes.tar.bz2
-size: 1230
-
-name: polkit
-ver: 1.0
-sha256: 341aa72c180e753c1c1839702e0242dc46360ba80aea6d93c5ae440e42f82ccf
-packagepath: polkit.tar.bz2
-size: 639099
+size: 1028
 
 name: wpa_cute
 ver: 1.0

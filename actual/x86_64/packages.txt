@@ -36,9 +36,9 @@ size: 6798
 
 name: ftr-pkg
 ver: 1.0
-sha256: cdc1cd1ad77fdfc6e7f25b0eae27666f473a4d661288de331a466aa9d829d07c
+sha256: ba57fd243f91d1531c9477d93cdb59fa71decfc40eb4cf68a100bb16a560b4d1
 packagepath: ftr-pkg.tar.bz2
-size: 2518207
+size: 2521088
 
 name: ftr-settings-manager
 ver: 1.0

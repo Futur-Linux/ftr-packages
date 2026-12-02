@@ -66,9 +66,9 @@ size: 247002
 
 name: kernel-modules-7.2
 ver: 1.0
-sha256: c4e8752e947199befcd91fd05a300fa199b810618a399bf6da0584d6f8ad94a9
+sha256: de733d98084c7ff698b7e3c537ca822d5b986a5020ed13b498cb0f282ec415ad
 packagepath: kernel-modules-7.2.tar.bz2
-size: 21320112
+size: 21322451
 
 name: limine
 ver: 1.0
